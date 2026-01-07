@@ -1,0 +1,10 @@
+runpod
+torch
+torchvision
+transformers
+pillow
+numpy<2
+scipy
+timm
+einops
+accelerate
